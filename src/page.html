@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#092437">
+<title>Siete Mareas · Duelo para dos</title>
+<style>
+/*FONTS*/
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#051b2b;background:radial-gradient(ellipse at center,#1d4761 10%,#061a2b 82%);font:16px/1.48 'DM Sans',Arial,sans-serif;color:#092437;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);-webkit-tap-highlight-color:transparent}
+#shell{max-width:100%;position:relative;box-shadow:0px 15px 48px #03122175;border-radius:20px;overflow:hidden;background:#092437;user-select:none;isolation:isolate;flex-shrink:0}
+canvas{display:block;width:100%;height:100%;pointer-events:none}
+#controls{position:absolute;inset:0}
+button{color:inherit;border:none;cursor:pointer;background:transparent;font:inherit;touch-action:manipulation}
+#controls button{position:absolute;display:block;padding:0;margin:0;border-radius:10px;opacity:1;border:0}
+#controls button:hover{background:#fffcda10}
+#controls button:active{background:#ffd08233}
+#controls button:focus-visible{outline:2.5px solid white;outline-offset:-1px;box-shadow:inset 0 0 0 4px #154e62}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:-1px}
+dialog{background:#fff3dc;color:#0c2e45;border:0;border-radius:20px;width:min(93vw,478px);max-width:95vw;max-height:90vh;max-height:90svh;padding:0;box-shadow:0 12px 64px #010f1f88}
+dialog::backdrop{background:#010e1ecc;backdrop-filter:blur(4px)}
+.head{position:sticky;top:0;display:flex;align-items:center;gap:12px;justify-content:space-between;background:#fff3dc;border-bottom:1px solid #16354824;padding:20px 24px 16px}
+h2{font:bold 27px/1.13 Fraunces,Georgia,serif;margin:0}h3{font:bold 18px/1.28 Fraunces,Georgia,serif;margin:22px 0 7px}
+#close{display:grid;place-items:center;flex:none;width:35px;height:35px;padding:0;background:#09243714;border-radius:50%;font:24px/1 Arial}
+#inner{padding:21px 24px 18px;font-size:15.5px}
+#inner p{margin:0 0 12px}
+#inner p:last-child{margin-bottom:0}
+.note{font-size:14px;color:#496577}
+#accept,.danger{display:block;background:#0d394f;color:#fff4da;border-radius:12px;padding:12px;margin:0 24px 22px;width:calc(100% - 48px);font-weight:bold;font-size:16px}
+.danger{margin:21px 0 0;width:100%;background:#a13d28}
+.pair{display:flex;align-items:center;justify-content:center;gap:16px;margin:18px 0}
+.pair span{border:2px solid currentColor;border-radius:8px;display:grid;place-items:center;width:47px;height:60px;font:bold 29px Fraunces,Georgia,serif}
+.wc,.west{color:#086473;font-weight:700}
+.ec,.east{color:#a93521;font-weight:700}
+.modes{display:grid;gap:8px;margin-top:17px}
+.modes button{border:1px solid #17486338;border-radius:12px;text-align:left;padding:13px;font-size:16px}
+.modes button.used{border-color:#227882;background:#1669640c}
+.modes button:hover{background:#dce7dc}
+.modes span{display:block;line-height:1.35;font-size:14px;color:#456172;margin-top:3px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;margin:16px 0 4px}
+th,td{text-align:center;border-bottom:1px solid #1e3e4c29;padding:8px 3px}th{font-size:13px}tr.chosen{background:#ffd47d}
+@media(max-width:600px){body{background:#092437}#shell{box-shadow:none;border-radius:0}}
+@media(max-width:390px){#inner,.head{padding-inline:16px} h2{font-size:24px}th,td{font-size:12px;padding:7px 3px}}
+</style></head>
+<body>
+<main id="shell" aria-label="Siete Mareas"><h1 class="sr">Siete Mareas</h1>
+<canvas id="table" aria-hidden="true"></canvas>
+<div class="sr" id="reading" aria-live="polite"></div><div id="controls"></div>
+</main>
+<dialog id="popup" aria-labelledby="dlgTitle"><div class="head"><h2 id="dlgTitle">Siete Mareas</h2><button aria-label="Cerrar" id="close">×</button></div><div id="inner"></div><button id="accept">Volver</button></dialog>
+<noscript>Abre el archivo en un navegador con JavaScript para jugar.</noscript>
+<script>
+(()=>{
+/*CODE*/
+})();
+</script>
+</body></html>

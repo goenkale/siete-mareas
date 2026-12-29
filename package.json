@@ -1,0 +1,13 @@
+{
+  "name": "siete-mareas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un duelo de cartas para dos puertos y un solo barco.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --check && node tests/engine.cjs && node tests/control.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
